@@ -25,5 +25,5 @@ Grupiliikmed ja tegevused rühma kaupa:
 - GitHub, Figma, VsCode, Google, Slack
 
 ### Päev 1
-- Ideede 
+- Ideede genereerimine
 - Figma tegemine
