@@ -23,3 +23,7 @@ Grupiliikmed ja tegevused rühma kaupa:
 ## Töövahendite loetelu:
 ### Projektis kasutatud töövahendid:
 - GitHub, Figma, VsCode, Google, Slack
+
+### Päev 1
+- Ideede 
+- Figma tegemine
