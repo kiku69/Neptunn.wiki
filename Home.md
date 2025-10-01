@@ -18,7 +18,7 @@ Grupiliikmed ja tegevused rühma kaupa:
  - Eliise Kukk -
 
 ## Selle projekti eesmärk:
-
+- Luua, väljamõeldud maailmast, infoportaal 
 
 ## Töövahendite loetelu:
 ### Projektis kasutatud töövahendid:
