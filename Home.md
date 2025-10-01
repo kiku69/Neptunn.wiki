@@ -14,19 +14,43 @@ Grupiliikmed ja tegevused rühma kaupa:
 
 ### TA-25
 
- - Anette Truupõld - Disain, kood
- - Eliise Kukk - Disain, kood
+ - Anette Truupõld -
+ - Eliise Kukk -
 
 ## Selle projekti eesmärk:
-- Luua, väljamõeldud maailmast, infoportaal 
+- Luua, väljamõeldud maailmast, infoportaal
 
 ## Töövahendite loetelu:
 ### Projektis kasutatud töövahendid:
-- GitHub, Figma, VsCode, Google, Slack
+- GitHub, Figma, VsCode, Google, Slack, (Chatgpt, Canva) image generator
 
 ### Päev 1
+- Ülesandega tutvumine ning ülesannete ning töö jaotus
 - Ideede genereerimine
 - Figma tegemine
+- Karaterite ning Maailmate ideede loomine ning piltide genereerimine AI abil
 
 ![IMG_0516](https://github.com/user-attachments/assets/bcd95970-41a5-4105-a6a9-a39a51b7c968)
+
+
+
+
+
+
+
+
+### Mida ma õppisin, mis oli positiivne ning mis oli negatiivne külg
+
+ - Jürgen Vander - 
+
+ - Kristofer Mere - 
+
+ - Kevin Siim - 
+
+ - Anette Truupõld -
+
+ - Eliise Kukk -
+
+
+
 
