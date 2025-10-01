@@ -10,12 +10,12 @@ Grupiliikmed ja tegevused rühma kaupa:
 
 ### TA-24
 
- - Kevin Siim
+ - Kevin Siim - Juhendaja
 
 ### TA-25
 
- - Anette Truupõld -
- - Eliise Kukk -
+ - Anette Truupõld - Disain, kood
+ - Eliise Kukk - Disain, kood
 
 ## Selle projekti eesmärk:
 - Luua, väljamõeldud maailmast, infoportaal 
