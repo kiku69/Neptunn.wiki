@@ -1,0 +1,25 @@
+# Grupp 3
+
+Grupiliikmed ja tegevused rühma kaupa:
+
+### TAK-23
+ 
+ - Jürgen Vander - Juhendaja
+
+ - Kristofer Mere - Juhendaja
+
+### TA-24
+
+ - Kevin Siim
+
+### TA-25
+
+ - Anette Truupõld -
+ - Eliise Kukk -
+
+## Selle projekti eesmärk:
+
+
+## Töövahendite loetelu:
+### Projektis kasutatud töövahendid:
+- GitHub, Figma, VsCode, Google, Slack
