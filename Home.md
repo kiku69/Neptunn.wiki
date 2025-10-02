@@ -34,6 +34,11 @@ Grupiliikmed ja tegevused rühma kaupa:
 
 
 ### Päev 2
+- Figmaga jätkamine
+- Koodi õpetamine
+- Koodiga alustamine
+![IMG_0518](https://github.com/user-attachments/assets/bab8756e-7ba8-4518-96f3-9ad4152a49b7)
+
 
 
 
