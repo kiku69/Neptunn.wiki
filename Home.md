@@ -33,6 +33,9 @@ Grupiliikmed ja tegevused rühma kaupa:
 ![IMG_0516](https://github.com/user-attachments/assets/bcd95970-41a5-4105-a6a9-a39a51b7c968)
 
 
+### Päev 2
+
+
 
 
 
