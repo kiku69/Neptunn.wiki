@@ -14,8 +14,8 @@ Grupiliikmed ja tegevused rühma kaupa:
 
 ### TA-25
 
- - Anette Truupõld -
- - Eliise Kukk -
+ - Anette Truupõld - Disain, kood
+ - Eliise Kukk - Disain, kood
 
 ## Selle projekti eesmärk:
 - Luua, väljamõeldud maailmast, infoportaal
@@ -32,13 +32,16 @@ Grupiliikmed ja tegevused rühma kaupa:
 
 ![IMG_0516](https://github.com/user-attachments/assets/bcd95970-41a5-4105-a6a9-a39a51b7c968)
 
-
 ### Päev 2
 - Figmaga jätkamine
 - Koodi õpetamine
 - Koodiga alustamine
+
 ![IMG_0518](https://github.com/user-attachments/assets/bab8756e-7ba8-4518-96f3-9ad4152a49b7)
 
+### Päev 3
+- Figma lõpetamine
+- Koodi lõpetamine
 
 
 
