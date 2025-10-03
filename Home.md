@@ -18,7 +18,7 @@ Grupiliikmed ja tegevused rühma kaupa:
  - Eliise Kukk - Disain, kood
 
 ## Selle projekti eesmärk:
-- Luua, väljamõeldud maailmast, infoportaal
+- Luua väljamõeldud maailmast infoportaal
 
 ## Töövahendite loetelu:
 ### Projektis kasutatud töövahendid:
@@ -58,7 +58,9 @@ Mulle väga meeldis, et saime sellise projekti. Tundsin, et läbi selle protsess
 Mega rahul meie projekti ja tiimiga. 
 
  - Eliise Kukk -
-
+Ma arvan, et meie tiimi koostöö ja üleüldine vibe on väga hea, saime kõik oma mõtted ja ideed ilusti kirja.
+Sain esimest korda Figmat kasutada ja tundma õppida. 
+Tunnen, et sain juurde palju uut kasulikku infot edasisteks õpinguteks. 
 
 
 
