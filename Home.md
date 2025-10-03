@@ -51,7 +51,7 @@ Grupiliikmed ja tegevused rühma kaupa:
 
  - Kristofer Mere - 
 
- - Kevin Siim - 
+ - Kevin Siim - Projekt oli vägagi huvitav. Kindlasti vedas ka meeskonnaga, kes olid täis tublisi ja tegusaid õppureid. Negatiivselt küljelt saaks öelda, et aega oli vähe. Oleks aega rohkem saanuks seda projekti veelgi paremaks teha. Kindlasti oli hea ja kindel tunne olla natukene team lead, aga me saime kõik võrdselt palju rääkida ning ideid jagada
 
  - Anette Truupõld -
 Mulle väga meeldis, et saime sellise projekti. Tundsin, et läbi selle protsessi õppisin päris palju ja väga lahe et meie lennukad ideed said teoks tehtud. Negatiivset külge ei oskagi kohe välja tuua, võibolla see et aega oleks rohkem olnud oleksime asja veel huvitavamaks ajanud. 
