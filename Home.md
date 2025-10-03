@@ -54,6 +54,8 @@ Grupiliikmed ja tegevused rühma kaupa:
  - Kevin Siim - 
 
  - Anette Truupõld -
+Mulle väga meeldis, et saime sellise projekti. Tundsin, et läbi selle protsessi õppisin päris palju ja väga lahe et meie lennukad ideed said teoks tehtud. Negatiivset külge ei oskagi kohe välja tuua, võibolla see et aega oleks rohkem olnud oleksime asja veel huvitavamaks ajanud. 
+Mega rahul meie projekti ja tiimiga. 
 
  - Eliise Kukk -
 
