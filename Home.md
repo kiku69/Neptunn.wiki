@@ -43,12 +43,7 @@ Grupiliikmed ja tegevused rühma kaupa:
 - Figma lõpetamine
 - Koodi lõpetamine
 
-
-
-
-
-
-
+![IMG20251003104727](https://github.com/user-attachments/assets/3f59a1b2-a5bc-4d96-aedb-271a4740a413)
 
 ### Mida ma õppisin, mis oli positiivne ning mis oli negatiivne külg
 
