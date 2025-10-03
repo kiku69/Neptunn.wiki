@@ -47,7 +47,7 @@ Grupiliikmed ja tegevused rühma kaupa:
 
 ### Mida ma õppisin, mis oli positiivne ning mis oli negatiivne külg
 
- - Jürgen Vander - 
+ - Jürgen Vander - Kõige rohkem meeldis mulle tiimi kaaslased esimese kursulased olid väga ägedad ja proovisid koguaeg kaasa lüüa.
 
  - Kristofer Mere - Mulle väga meeldis projekt. Tiimi kohta pole midagi halba öelda, kõik said oma ülessannetega hakkama. Ise sain teha wikit, readme'd ja figmat. Negatiivset polnud minu arvates midagi.
 
