@@ -49,7 +49,7 @@ Grupiliikmed ja tegevused rühma kaupa:
 
  - Jürgen Vander - 
 
- - Kristofer Mere - 
+ - Kristofer Mere - Mulle väga meeldis projekt. Tiimi kohta pole midagi halba öelda, kõik said oma ülessannetega hakkama. Ise sain teha wikit, readme'd ja figmat. Negatiivset polnud minu arvates midagi.
 
  - Kevin Siim - Projekt oli vägagi huvitav. Kindlasti vedas ka meeskonnaga, kes olid täis tublisi ja tegusaid õppureid. Negatiivselt küljelt saaks öelda, et aega oli vähe. Oleks aega rohkem saanuks seda projekti veelgi paremaks teha. Kindlasti oli hea ja kindel tunne olla natukene team lead, aga me saime kõik võrdselt palju rääkida ning ideid jagada
 
